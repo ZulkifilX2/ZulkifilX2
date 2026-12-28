@@ -10,9 +10,11 @@ I work on applied machine learning, reliable AI agents and software engineering.
 
 **[Knowledge distillation](https://github.com/ZulkifilX2/knowledge-distillation-reproduction)** — Research in progress: reproducing Hinton et al. on MNIST with PyTorch and investigating robustness under image corruption. Experimental code and results are being prepared for publication in the repository.
 
-**[UM SkillBridge](https://github.com/ZulkifilX2/UM-SkillBridge)** — Peer-learning platform for connecting students who want to teach or learn skills.
-
 **[EV purchase prediction](https://github.com/ZulkifilX2/ev-purchase-prediction)** — Applied ML experiments for a binary prediction task, evaluated using ROC-AUC.
+
+### Other projects
+
+[KATHE](https://github.com/ZulkifilX2/KATHE) · [UM SkillBridge](https://github.com/ZulkifilX2/UM-SkillBridge)
 
 ### Areas of interest
 
